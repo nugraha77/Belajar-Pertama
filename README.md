@@ -1,4 +1,4 @@
- Halo, Saya Belajar GitHub
+ Halo, Saya Belajar GitHuB
 
 Saya belajar coding dari HP.
 Target saya bisa buat website untuk UMKM.
